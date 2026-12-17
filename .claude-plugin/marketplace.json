@@ -15,6 +15,12 @@
       "version": "0.21.0"
     },
     {
+      "name": "ankka-flow",
+      "source": "./plugins/ankka-flow",
+      "description": "The ankka-flow documentation as skills — designing pipelines of streamlets over Kafka, choosing an engine, writing and testing a Pekko Streams or Flink streamlet, reading and writing ankka topics, and deploying and operating pipelines on Kubernetes.",
+      "version": "0.7.0"
+    },
+    {
       "name": "pr-review",
       "source": "./plugins/pr-review",
       "description": "Code review as skills: the general checklist every pull request is checked against, then the checklist of each language the diff touches (Scala, Java, Kotlin, Go, Python, Rust, TypeScript); findings labelled by severity with a verdict. Needs nothing from ankka.",
